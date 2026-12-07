@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=1E9BE8&center=true&vCenter=true&width=600&lines=%24+whoami;Ram+Prakash+Chaudhary;React+Native+Developer;Building+apps+for+Nepal+%F0%9F%87%B3%F0%9F%87%B5" alt="Typing animation: Ram Prakash Chaudhary, React Native Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=1E9BE8&center=true&vCenter=true&width=600&lines=%24+whoami;Ram+Prakash+Chaudhary;React+Native+Developer;Building+apps" alt="Typing animation: Ram Prakash Chaudhary, React Native Developer" />
 </p>
 
 <p align="center">
